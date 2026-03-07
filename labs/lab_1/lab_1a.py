@@ -11,6 +11,8 @@ def main():
     name = "Tristan" # TODO: Insert your name between the double quotes
 
     print(f"{name}, Welcome to the CSS course!")
+    print("Hi everyone, my name is Tristan Tsou. I've been interested in engineering and using AI for motion analysis. In my free time, I love playing sports, primarily track, taekwondo, and going to the gym with my friends. I'm looking forward to getting to work with everyone!")
+
 
 if __name__ == "__main__":
     main()
